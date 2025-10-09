@@ -40,6 +40,7 @@ RUN apt-get update && apt-get install -y \
     xdg-utils \
     libu2f-udev \
     libvulkan1
+    
 
 USER        container
 ENV         USER=container HOME=/home/container
