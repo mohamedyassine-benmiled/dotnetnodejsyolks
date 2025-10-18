@@ -16,6 +16,7 @@ jobs:
       fail-fast: false
       matrix:
         tag:
+          - 820
           - 920
     steps:
       - uses: actions/checkout@v4
