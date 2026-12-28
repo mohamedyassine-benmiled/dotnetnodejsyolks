@@ -14,8 +14,7 @@ jobs:
       fail-fast: false
       matrix:
         tag:
-          - 820
-          - 920
+          - 1026
     steps:
       - uses: actions/checkout@v4
             # Setup QEMU for ARM64 Build
@@ -36,4 +35,5 @@ jobs:
           push: true
           tags: |
             ghcr.io/${{ github.repository_owner }}/yolks:dotnet_${{ matrix.tag }}
+            ghcr.io/${{ github.repository_owner }}/yolks:dotnet_${{ matrix.tag }}-build${{ github.run_number }}
             ${{ github.repository_owner == 'pelican-eggs' && format('ghcr.io/parkervcp/yolks:dotnet_{0}', matrix.tag) || '' }}
